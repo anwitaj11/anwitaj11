@@ -1,4 +1,4 @@
-<p align="right"><sub>ANWITA JINDHAM &nbsp; / &nbsp; GEORGIA TECH &nbsp; / &nbsp; 2026</sub></p>
+<p align="right"><sub>ANWITA JINDHAM &nbsp; / &nbsp; GEORGIA TECH &nbsp; / &nbsp; 2029</sub></p>
 
 <img src="./assets/hero-v2.svg" alt="Anwita Jindham — animated orbital study" width="100%" />
 
